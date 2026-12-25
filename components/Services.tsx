@@ -22,11 +22,11 @@ export default function Services() {
       <h2 className="reveal text-sm text-[var(--muted)] tracking-widest uppercase mb-16">
         What I do
       </h2>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 stagger-children">
         {services.map((s, i) => (
           <div
             key={s.title}
-            className="reveal bg-[var(--surface)] rounded-2xl p-8 flex flex-col gap-6"
+            className="reveal service-card bg-[var(--surface)] rounded-2xl p-8 flex flex-col gap-6"
             style={{ transitionDelay: `${i * 0.12}s` }}
           >
             <pre className="text-[var(--accent)] text-xs leading-tight font-mono select-none">

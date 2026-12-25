@@ -72,7 +72,7 @@ export default function WorksPage() {
                           className="text-[11px] px-2.5 py-0.5 rounded-full"
                           style={{
                             backgroundColor: "var(--accent)",
-                            color: "#fff",
+                            color: "var(--bg)",
                           }}
                         >
                           0{i + 1}

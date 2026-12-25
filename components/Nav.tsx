@@ -38,7 +38,7 @@ export default function Nav() {
               key={item.label}
               href={item.href}
               onClick={() => setOpen(false)}
-              className="text-4xl md:text-5xl font-serif italic hover:text-[var(--accent)] transition-colors"
+              className="text-4xl md:text-5xl font-serif italic hover:text-[var(--accent)] transition-colors line-draw"
             >
               {item.label}
             </Link>

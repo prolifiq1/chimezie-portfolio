@@ -27,7 +27,7 @@ export default function Articles() {
           Articles, News &amp; Insight
         </h2>
       </div>
-      <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-8 stagger-children">
         {articles.map((a, i) => (
           <article
             key={a.title}

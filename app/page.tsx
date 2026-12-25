@@ -41,12 +41,19 @@ export default function Home() {
 
       <main>
         <Hero />
+        <div className="section-divider" />
         <About />
+        <div className="section-divider" />
         <Services />
+        <div className="section-divider" />
         <Work />
+        <div className="section-divider" />
         <Experience />
+        <div className="section-divider" />
         <Testimonials />
+        <div className="section-divider" />
         <Articles />
+        <div className="section-divider" />
         <Contact />
       </main>
       <Footer />

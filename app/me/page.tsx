@@ -154,28 +154,28 @@ export default function MePage() {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen page-enter">
+    <div className="bg-[var(--bg)] min-h-screen page-enter">
       <Nav />
 
       {/* Hero */}
       <section className="pt-32 pb-12 md:pt-40 md:pb-16 px-6 md:px-10 max-w-[1400px] mx-auto">
-        <h1 className="hero-line hero-line-2 text-[clamp(48px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-black mb-12">
+        <h1 className="hero-line hero-line-2 text-[clamp(48px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-[var(--ink)] mb-12">
           JOSEPH
           <br />
           CHIMEZIE
         </h1>
 
         <div className="flex items-start justify-between gap-8 mb-10">
-          <h2 className="text-lg text-black/30">about.</h2>
+          <h2 className="text-lg text-[var(--muted)]">about.</h2>
           <a
             href="/resume"
-            className="text-sm text-black border border-black/20 rounded-full px-5 py-2.5 hover:bg-black hover:text-white transition-colors flex-shrink-0"
+            className="text-sm text-[var(--ink)] border border-[var(--border)] rounded-full px-5 py-2.5 hover:bg-white hover:text-black transition-colors flex-shrink-0"
           >
             View Resume
           </a>
         </div>
 
-        <p className="text-[clamp(20px,3.5vw,36px)] font-black text-black leading-snug tracking-tight max-w-4xl mb-10">
+        <p className="text-[clamp(20px,3.5vw,36px)] font-black text-[var(--ink)] leading-snug tracking-tight max-w-4xl mb-10">
           I collaborate with startups and growth-stage companies worldwide,
           designing products that convert — across fintech, insurtech, and SaaS.
         </p>
@@ -195,7 +195,7 @@ export default function MePage() {
             />
           </div>
           <div className="flex flex-col justify-end">
-            <p className="text-sm md:text-base italic text-justified text-black/60 leading-relaxed">
+            <p className="text-sm md:text-base italic text-justified text-[var(--ink)]/60 leading-relaxed">
               I&apos;m dedicated to crafting functional, conversion-focused
               products that seamlessly align with my clients&apos; unique needs
               and long-term goals. 5+ years across fintech, insurtech, and
@@ -206,8 +206,8 @@ export default function MePage() {
       </section>
 
       {/* Services */}
-      <section className="py-20 md:py-28 px-6 md:px-10 max-w-[1400px] mx-auto border-t border-black/10">
-        <h2 className="reveal text-lg text-black/30 mb-10">services.</h2>
+      <section className="py-20 md:py-28 px-6 md:px-10 max-w-[1400px] mx-auto border-t border-[var(--border)]">
+        <h2 className="reveal text-lg text-[var(--muted)] mb-10">services.</h2>
         <div className="reveal space-y-1 text-center">
           {[
             "PRODUCT DESIGN",
@@ -218,7 +218,7 @@ export default function MePage() {
           ].map((service) => (
             <p
               key={service}
-              className="text-[clamp(28px,6vw,72px)] font-black italic tracking-tight text-black"
+              className="text-[clamp(28px,6vw,72px)] font-black italic tracking-tight text-[var(--ink)]"
             >
               {service}
             </p>
@@ -231,12 +231,12 @@ export default function MePage() {
       <section className="py-24 md:py-32 px-6 md:px-10 max-w-[1400px] mx-auto">
         <div className="grid md:grid-cols-[1fr_2fr] gap-16">
           <div>
-            <h2 className="reveal text-lg text-black/30 mb-4">story.</h2>
+            <h2 className="reveal text-lg text-[var(--muted)] mb-4">story.</h2>
             <p className="reveal text-2xl md:text-3xl font-black tracking-tight leading-tight">
               More than a job title.
             </p>
           </div>
-          <div className="reveal space-y-5 text-black/60 text-base md:text-lg italic text-justified leading-relaxed">
+          <div className="reveal space-y-5 text-[var(--ink)]/60 text-base md:text-lg italic text-justified leading-relaxed">
             <p>
               I grew up in Lagos. Chaotic, fast, deeply human. Watching how
               people navigate commerce, negotiate under pressure, and make
@@ -265,8 +265,8 @@ export default function MePage() {
       </section>
 
       {/* Interests */}
-      <section className="py-24 md:py-32 px-6 md:px-10 max-w-[1400px] mx-auto border-t border-black/10">
-        <h2 className="reveal text-lg text-black/30 mb-4">interests.</h2>
+      <section className="py-24 md:py-32 px-6 md:px-10 max-w-[1400px] mx-auto border-t border-[var(--border)]">
+        <h2 className="reveal text-lg text-[var(--muted)] mb-4">interests.</h2>
         <p className="reveal text-2xl md:text-3xl font-black tracking-tight mb-16">
           Life outside the Figma file.
         </p>
@@ -285,8 +285,8 @@ export default function MePage() {
             </div>
             <div className="p-8 md:p-12 flex flex-col justify-between bg-surface">
               <div>
-                <p className="text-sm text-black/30 mb-6">books.</p>
-                <p className="text-black/60 italic text-justified leading-relaxed mb-8">
+                <p className="text-sm text-[var(--muted)] mb-6">books.</p>
+                <p className="text-[var(--ink)]/60 italic text-justified leading-relaxed mb-8">
                   I read the way some designers sketch: constantly, and across
                   disciplines. Behavioural economics, design history, cognitive
                   science, fiction that breaks structural rules. Hosseini writes
@@ -294,15 +294,15 @@ export default function MePage() {
                   reminds me why empathy is a skill, not just a value.
                 </p>
               </div>
-              <div className="border-t border-black/10 pt-6">
-                <p className="text-xs text-black/30 mb-4">Currently Reading</p>
+              <div className="border-t border-[var(--border)] pt-6">
+                <p className="text-xs text-[var(--muted)] mb-4">Currently Reading</p>
                 <div className="flex items-center gap-5">
                   <div className="relative w-16 h-24 flex-shrink-0 rounded-lg overflow-hidden shadow-lg">
                     <Image src={IMAGES.currentBook} alt="On Earth We're Briefly Gorgeous" fill className="object-cover" sizes="64px" />
                   </div>
                   <div>
-                    <p className="font-bold text-black leading-snug mb-1">On Earth We&apos;re Briefly Gorgeous</p>
-                    <p className="text-sm text-black/40">Ocean Vuong</p>
+                    <p className="font-bold text-[var(--ink)] leading-snug mb-1">On Earth We&apos;re Briefly Gorgeous</p>
+                    <p className="text-sm text-[var(--ink)]/40">Ocean Vuong</p>
                   </div>
                 </div>
               </div>
@@ -417,8 +417,8 @@ export default function MePage() {
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
             <span className="text-xl">&#127918;</span>
             <div>
-              <h3 className="font-bold text-black text-sm">Games</h3>
-              <p className="text-xs text-black/40 leading-snug">Every great game is a masterclass in onboarding.</p>
+              <h3 className="font-bold text-[var(--ink)] text-sm">Games</h3>
+              <p className="text-xs text-[var(--ink)]/40 leading-snug">Every great game is a masterclass in onboarding.</p>
             </div>
           </div>
           <div className="reveal col-span-6 md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
@@ -435,8 +435,8 @@ export default function MePage() {
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
             <span className="text-xl">&#9992;&#65039;</span>
             <div>
-              <h3 className="font-bold text-black text-sm">Travel</h3>
-              <p className="text-xs text-black/40 leading-snug">Every new city is an unsolicited UX audit.</p>
+              <h3 className="font-bold text-[var(--ink)] text-sm">Travel</h3>
+              <p className="text-xs text-[var(--ink)]/40 leading-snug">Every new city is an unsolicited UX audit.</p>
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
@@ -453,8 +453,8 @@ export default function MePage() {
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
             <span className="text-xl">&#9997;&#127998;</span>
             <div>
-              <h3 className="font-bold text-black text-sm">Writing</h3>
-              <p className="text-xs text-black/40 leading-snug">Short fiction on African Writer. Essays on Substack.</p>
+              <h3 className="font-bold text-[var(--ink)] text-sm">Writing</h3>
+              <p className="text-xs text-[var(--ink)]/40 leading-snug">Short fiction on African Writer. Essays on Substack.</p>
             </div>
           </div>
           <div className="reveal col-span-6 md:col-span-8 row-span-2 relative overflow-hidden rounded-2xl group">
@@ -473,10 +473,10 @@ export default function MePage() {
       </section>
 
       {/* Writing */}
-      <section className="py-24 md:py-32 px-6 md:px-10 border-t border-black/10">
+      <section className="py-24 md:py-32 px-6 md:px-10 border-t border-[var(--border)]">
         <div className="max-w-[1400px] mx-auto">
           <div className="reveal flex items-center justify-between mb-4">
-            <h2 className="text-lg text-black/30">writing.</h2>
+            <h2 className="text-lg text-[var(--muted)]">writing.</h2>
           </div>
           <p className="reveal text-2xl md:text-3xl font-black tracking-tight mb-12">
             Because words matter too.
@@ -491,7 +491,7 @@ export default function MePage() {
                 className={`text-sm px-5 py-2 rounded-full border transition-colors duration-200 ${
                   activeTab === tab
                     ? "bg-black text-white border-black"
-                    : "border-black/15 text-black/40 hover:border-black/40 hover:text-black"
+                    : "border-[var(--border)] text-[var(--ink)]/40 hover:border-[var(--ink)]/40 hover:text-[var(--ink)]"
                 }`}
               >
                 {tab}
@@ -511,14 +511,14 @@ export default function MePage() {
                   style={{ transitionDelay: `${Math.min(i * 0.06, 0.4)}s` }}
                 >
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs text-black/30">{piece.type}</span>
-                    <span className="text-xs text-black/20">{piece.year}</span>
+                    <span className="text-xs text-[var(--muted)]">{piece.type}</span>
+                    <span className="text-xs text-[var(--ink)]/20">{piece.year}</span>
                   </div>
-                  <h3 className="text-base font-bold text-black mb-1 leading-snug">{piece.title}</h3>
-                  <p className="text-xs text-black/40 mb-3">{piece.publication}</p>
-                  <p className="text-sm text-black/50 italic leading-relaxed flex-1 mb-5">{piece.description}</p>
+                  <h3 className="text-base font-bold text-[var(--ink)] mb-1 leading-snug">{piece.title}</h3>
+                  <p className="text-xs text-[var(--ink)]/40 mb-3">{piece.publication}</p>
+                  <p className="text-sm text-[var(--ink)]/50 italic leading-relaxed flex-1 mb-5">{piece.description}</p>
                   {piece.url && (
-                    <a href={piece.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs text-black group-hover:gap-3 transition-all duration-300 mt-auto">
+                    <a href={piece.url} target="_blank" rel="noopener noreferrer" className="flex items-center gap-1.5 text-xs text-[var(--ink)] group-hover:gap-3 transition-all duration-300 mt-auto">
                       <span>{piece.type === "Essays" ? "Read essays" : "Read story"}</span>
                       <span className="group-hover:translate-x-1 transition-transform duration-300">&rarr;</span>
                     </a>
@@ -531,10 +531,10 @@ export default function MePage() {
       </section>
 
       {/* Now */}
-      <section className="bg-surface border-y border-black/10 py-24 md:py-32 px-6 md:px-10">
+      <section className="bg-surface border-y border-[var(--border)] py-24 md:py-32 px-6 md:px-10">
         <div className="max-w-[1400px] mx-auto grid md:grid-cols-[1fr_2fr] gap-16">
           <div>
-            <h2 className="reveal text-lg text-black/30 mb-4">now.</h2>
+            <h2 className="reveal text-lg text-[var(--muted)] mb-4">now.</h2>
             <p className="reveal text-2xl md:text-3xl font-black tracking-tight leading-tight">
               What I&apos;m up to.
             </p>
@@ -543,13 +543,13 @@ export default function MePage() {
             {now.map((item, i) => (
               <div
                 key={i}
-                className="reveal flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-8 py-5 border-b border-black/8 last:border-0"
+                className="reveal flex flex-col sm:flex-row sm:items-baseline gap-1 sm:gap-8 py-5 border-b border-[var(--border)] last:border-0"
                 style={{ transitionDelay: `${i * 0.08}s` }}
               >
-                <span className="text-sm text-black/30 w-28 flex-shrink-0">{item.label}</span>
+                <span className="text-sm text-[var(--muted)] w-28 flex-shrink-0">{item.label}</span>
                 <div>
-                  <p className="text-sm font-medium text-black">{item.value}</p>
-                  {item.sub && <p className="text-xs text-black/40 mt-0.5">{item.sub}</p>}
+                  <p className="text-sm font-medium text-[var(--ink)]">{item.value}</p>
+                  {item.sub && <p className="text-xs text-[var(--ink)]/40 mt-0.5">{item.sub}</p>}
                 </div>
               </div>
             ))}
@@ -559,7 +559,7 @@ export default function MePage() {
 
       {/* Values */}
       <section className="py-24 md:py-32 px-6 md:px-10 max-w-[1400px] mx-auto">
-        <h2 className="reveal text-lg text-black/30 mb-4">values.</h2>
+        <h2 className="reveal text-lg text-[var(--muted)] mb-4">values.</h2>
         <p className="reveal text-2xl md:text-3xl font-black tracking-tight mb-16">
           Design principles I actually live by.
         </p>
@@ -570,9 +570,9 @@ export default function MePage() {
               className="reveal bg-surface rounded-2xl p-8"
               style={{ transitionDelay: `${i * 0.08}s` }}
             >
-              <p className="text-xs text-black/20 mb-4">{String(i + 1).padStart(2, "0")}</p>
-              <h3 className="text-lg font-bold text-black mb-3">{v.title}</h3>
-              <p className="text-sm italic text-black/50 leading-relaxed">{v.body}</p>
+              <p className="text-xs text-[var(--ink)]/20 mb-4">{String(i + 1).padStart(2, "0")}</p>
+              <h3 className="text-lg font-bold text-[var(--ink)] mb-3">{v.title}</h3>
+              <p className="text-sm italic text-[var(--ink)]/50 leading-relaxed">{v.body}</p>
             </div>
           ))}
         </div>

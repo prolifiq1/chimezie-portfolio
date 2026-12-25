@@ -18,7 +18,7 @@ export default function Hero() {
 
       {/* Giant background name */}
       <div className="hero-animate hero-animate-3 absolute bottom-8 left-0 right-0 flex justify-center pointer-events-none select-none">
-        <span className="text-[20vw] md:text-[16vw] font-bold leading-none text-[var(--accent)] opacity-90 tracking-tight lowercase">
+        <span className="text-[20vw] md:text-[16vw] font-bold leading-none text-[var(--accent)] opacity-90 tracking-tight lowercase text-shimmer">
           chimezie
         </span>
       </div>
@@ -27,7 +27,7 @@ export default function Hero() {
       <div className="hero-animate hero-animate-4 relative z-10">
         <Link
           href="/work"
-          className="inline-flex items-center gap-2 text-[var(--accent)] font-medium text-sm hover:gap-3 transition-all"
+          className="inline-flex items-center gap-2 text-[var(--accent)] font-medium text-sm hover:gap-3 transition-all line-draw"
         >
           See my work
           <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="mt-0.5">

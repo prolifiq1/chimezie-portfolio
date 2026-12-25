@@ -9,28 +9,28 @@ const projects = [
     title: "Casava Insurtech",
     category: "Dashboard Design",
     image: "/casava/hero-mockup.jpg",
-    color: "#1A5C3A",
+    color: "#1A1A1A",
   },
   {
     slug: "kaabo",
     title: "Kaabo PropTech",
     category: "UX Redesign",
     image: "/kaabo/detail-property.png",
-    color: "#2D1B69",
+    color: "#222222",
   },
   {
     slug: "bitpowr",
     title: "BitPowr",
     category: "Blockchain Infra",
     image: "/bitpowr/hero-mockup.jpg",
-    color: "#0A1628",
+    color: "#151515",
   },
   {
     slug: "hydrogen",
     title: "Hydrogen Pay",
     category: "Fintech Design",
     image: "/hydrogen/hero-mockup.jpg",
-    color: "#003366",
+    color: "#181818",
   },
 ];
 
@@ -49,7 +49,7 @@ export default function Work() {
         </Link>
       </div>
 
-      <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <div className="grid grid-cols-1 md:grid-cols-2 gap-6 stagger-children">
         {projects.map((p, i) => (
           <Link
             key={p.slug}
