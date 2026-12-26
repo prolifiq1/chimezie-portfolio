@@ -189,7 +189,7 @@ export default function MePage() {
               src="/me/portrait.jpg"
               alt="Joseph Chimezie"
               fill
-              className="object-cover object-top"
+              className="grayscale object-cover object-top"
               sizes="(max-width: 768px) 100vw, 60vw"
               priority
             />
@@ -243,7 +243,7 @@ export default function MePage() {
               decisions with incomplete information gave me an early education
               in the kind of UX no textbook teaches. We moved to Onitsha,
               where I finished secondary school before studying{" "}
-              <span className="text-black not-italic font-medium">Engineering at the University of Benin</span>.
+              <span className="text-[var(--ink)] not-italic font-medium">Engineering at the University of Benin</span>.
             </p>
             <p>
               Engineering taught me to think in systems. Design gave me a
@@ -255,7 +255,7 @@ export default function MePage() {
             </p>
             <p>
               I&apos;m currently based in Hull, having completed an{" "}
-              <span className="text-black not-italic font-medium">MSc in AI and Data Science (Distinction) at the University of Hull</span>,
+              <span className="text-[var(--ink)] not-italic font-medium">MSc in AI and Data Science (Distinction) at the University of Hull</span>,
               because the next frontier of UX is data-informed, not just
               user-informed. And yes, supporting United from Hull
               is exactly as character-building as it sounds.
@@ -298,7 +298,7 @@ export default function MePage() {
                 <p className="text-xs text-[var(--muted)] mb-4">Currently Reading</p>
                 <div className="flex items-center gap-5">
                   <div className="relative w-16 h-24 flex-shrink-0 rounded-lg overflow-hidden shadow-lg">
-                    <Image src={IMAGES.currentBook} alt="On Earth We're Briefly Gorgeous" fill className="object-cover" sizes="64px" />
+                    <Image src={IMAGES.currentBook} alt="On Earth We're Briefly Gorgeous" fill className="grayscale object-cover" sizes="64px" />
                   </div>
                   <div>
                     <p className="font-bold text-[var(--ink)] leading-snug mb-1">On Earth We&apos;re Briefly Gorgeous</p>
@@ -312,15 +312,15 @@ export default function MePage() {
 
         {/* Football Featured */}
         <div className="reveal mb-3 rounded-2xl overflow-hidden">
-          <div className="relative grid md:grid-cols-[3fr_2fr] min-h-[420px]" style={{ background: "#0a0002" }}>
+          <div className="relative grid md:grid-cols-[3fr_2fr] min-h-[420px]" style={{ background: "#0a0a0a" }}>
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
-              <Image src={IMAGES.mufcCrest} alt="" width={400} height={400} className="object-contain" />
+              <Image src={IMAGES.mufcCrest} alt="" width={400} height={400} className="grayscale object-contain" />
             </div>
             <div className="relative z-10 p-8 md:p-12 flex flex-col justify-between">
               <div>
                 <p className="text-sm text-white/30 mb-6">football.</p>
                 <h3 className="text-3xl md:text-4xl font-black text-white tracking-tight mb-2">Manchester United</h3>
-                <p className="text-sm font-bold mb-6" style={{ color: "#e00000" }}>Blood bleeds red.</p>
+                <p className="text-sm font-bold mb-6" style={{ color: "#F5F5F5" }}>Blood bleeds red.</p>
                 <p className="text-white/60 italic text-justified leading-relaxed mb-8 max-w-lg">
                   I&apos;ve been a United fan since I was 5 years old. Not because
                   it was easy. Anyone who followed the post-Ferguson era knows
@@ -330,7 +330,7 @@ export default function MePage() {
                 </p>
               </div>
               <div className="flex items-center gap-4">
-                <Image src={IMAGES.mufcCrest} alt="Manchester United FC" width={40} height={40} className="object-contain" />
+                <Image src={IMAGES.mufcCrest} alt="Manchester United FC" width={40} height={40} className="grayscale object-contain" />
                 <div>
                   <p className="text-xs text-white/30 mb-0.5">Supporting since</p>
                   <p className="text-sm font-bold text-white">Age 5 · Old Trafford is a cathedral.</p>
@@ -339,12 +339,12 @@ export default function MePage() {
             </div>
             <div className="relative min-h-72 md:min-h-full overflow-hidden">
               <Image src={IMAGES.bruno} alt="Bruno Fernandes" fill className="object-cover object-top grayscale" sizes="(max-width: 768px) 100vw, 33vw" />
-              <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(180,0,0,0.25) 0%, transparent 60%)" }} />
-              <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #0a0002 0%, transparent 30%)" }} />
+              <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(0,0,0,0.25) 0%, transparent 60%)" }} />
+              <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #0a0a0a 0%, transparent 30%)" }} />
               <div className="absolute bottom-6 right-6 text-right">
                 <p className="text-xs text-white/40 mb-1">Favourite Current Player</p>
                 <p className="text-lg font-bold text-white">Bruno Fernandes</p>
-                <p className="text-xs font-bold mt-0.5" style={{ color: "#e00000" }}>The Captain.</p>
+                <p className="text-xs font-bold mt-0.5" style={{ color: "#F5F5F5" }}>The Captain.</p>
               </div>
             </div>
           </div>
@@ -392,7 +392,7 @@ export default function MePage() {
         {/* Life Mosaic */}
         <div className="grid grid-cols-6 md:grid-cols-12 gap-2 md:gap-3 auto-rows-[120px] md:auto-rows-[140px]">
           <div className="reveal col-span-3 md:col-span-4 row-span-3 relative overflow-hidden rounded-2xl group">
-            <Image src="/me/gym.jpg" alt="At the gym" fill className="object-cover object-[center_20%] group-hover:scale-[1.03] transition-transform duration-700" sizes="(max-width: 768px) 50vw, 33vw" />
+            <Image src="/me/gym.jpg" alt="At the gym" fill className="grayscale object-cover object-[center_20%] group-hover:scale-[1.03] transition-transform duration-700" sizes="(max-width: 768px) 50vw, 33vw" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
             <div className="absolute bottom-4 left-4">
               <p className="text-xs text-white/50">Discipline</p>
@@ -400,14 +400,14 @@ export default function MePage() {
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-2 bg-black rounded-2xl p-5 md:p-6 flex flex-col justify-between">
-            <span className="text-2xl">&#127947;&#127998;</span>
+            <span className="text-2xl grayscale">&#127947;&#127998;</span>
             <div>
               <h3 className="font-bold text-white mb-1 text-sm md:text-base">Gym</h3>
               <p className="text-xs md:text-sm text-white/50 leading-relaxed">Consistency compounds. The discipline to show up on hard days bleeds directly into design.</p>
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
-            <Image src="/me/travel.jpg" alt="Travelling" fill className="object-cover object-[center_25%] group-hover:scale-[1.03] transition-transform duration-700" sizes="(max-width: 768px) 50vw, 33vw" />
+            <Image src="/me/travel.jpg" alt="Travelling" fill className="grayscale object-cover object-[center_25%] group-hover:scale-[1.03] transition-transform duration-700" sizes="(max-width: 768px) 50vw, 33vw" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/20 to-transparent" />
             <div className="absolute bottom-4 left-4">
               <p className="text-xs text-white/50">On the move</p>
@@ -415,50 +415,50 @@ export default function MePage() {
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
-            <span className="text-xl">&#127918;</span>
+            <span className="text-xl grayscale">&#127918;</span>
             <div>
               <h3 className="font-bold text-[var(--ink)] text-sm">Games</h3>
               <p className="text-xs text-[var(--ink)]/40 leading-snug">Every great game is a masterclass in onboarding.</p>
             </div>
           </div>
           <div className="reveal col-span-6 md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
-            <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/pullups.mp4" />
+            <video autoPlay muted loop playsInline className="grayscale absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/pullups.mp4" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent" />
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-black rounded-2xl p-4 md:p-5 flex items-center gap-3">
-            <span className="text-xl">&#127925;</span>
+            <span className="text-xl grayscale">&#127925;</span>
             <div>
               <h3 className="font-bold text-white text-sm">Music</h3>
               <p className="text-xs text-white/50 leading-snug">Afrobeats for energy. Lo-fi for deep focus.</p>
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
-            <span className="text-xl">&#9992;&#65039;</span>
+            <span className="text-xl grayscale">&#9992;&#65039;</span>
             <div>
               <h3 className="font-bold text-[var(--ink)] text-sm">Travel</h3>
               <p className="text-xs text-[var(--ink)]/40 leading-snug">Every new city is an unsolicited UX audit.</p>
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
-            <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/cable-fly.mp4" />
+            <video autoPlay muted loop playsInline className="grayscale absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/cable-fly.mp4" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-black rounded-2xl p-4 md:p-5 flex items-center gap-3">
-            <span className="text-xl">&#127859;</span>
+            <span className="text-xl grayscale">&#127859;</span>
             <div>
               <h3 className="font-bold text-white text-sm">Cooking</h3>
               <p className="text-xs text-white/50 leading-snug">The closest analogy to product design I&apos;ve found.</p>
             </div>
           </div>
           <div className="reveal col-span-3 md:col-span-4 row-span-1 bg-surface rounded-2xl p-4 md:p-5 flex items-center gap-3">
-            <span className="text-xl">&#9997;&#127998;</span>
+            <span className="text-xl grayscale">&#9997;&#127998;</span>
             <div>
               <h3 className="font-bold text-[var(--ink)] text-sm">Writing</h3>
               <p className="text-xs text-[var(--ink)]/40 leading-snug">Short fiction on African Writer. Essays on Substack.</p>
             </div>
           </div>
           <div className="reveal col-span-6 md:col-span-8 row-span-2 relative overflow-hidden rounded-2xl group">
-            <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/bench-press.mp4" />
+            <video autoPlay muted loop playsInline className="grayscale absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/bench-press.mp4" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
             <div className="absolute bottom-4 left-4">
               <p className="text-xs text-white/50">42kg dumbbells</p>
@@ -466,7 +466,7 @@ export default function MePage() {
             </div>
           </div>
           <div className="reveal hidden md:block md:col-span-4 row-span-2 relative overflow-hidden rounded-2xl group">
-            <video autoPlay muted loop playsInline className="absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/outdoor-vibe.mp4" />
+            <video autoPlay muted loop playsInline className="grayscale absolute inset-0 w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-700" src="/me/outdoor-vibe.mp4" />
             <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent" />
           </div>
         </div>
@@ -490,7 +490,7 @@ export default function MePage() {
                 onClick={() => setActiveTab(tab)}
                 className={`text-sm px-5 py-2 rounded-full border transition-colors duration-200 ${
                   activeTab === tab
-                    ? "bg-black text-white border-black"
+                    ? "bg-white text-black border-white"
                     : "border-[var(--border)] text-[var(--ink)]/40 hover:border-[var(--ink)]/40 hover:text-[var(--ink)]"
                 }`}
               >

@@ -119,7 +119,7 @@ export default function WorksPage() {
                           src={cs.heroMockupImage}
                           alt={cs.company}
                           fill
-                          className="object-cover transition-transform duration-600 group-hover:scale-[1.03]"
+                          className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-[1.03]"
                           sizes="(max-width: 768px) 100vw, 60vw"
                         />
                       ) : cs.heroImages && cs.heroImages.length > 0 ? (
@@ -127,7 +127,7 @@ export default function WorksPage() {
                           src={cs.heroImages[0]}
                           alt={cs.company}
                           fill
-                          className="object-cover object-top transition-transform duration-600 group-hover:scale-[1.03]"
+                          className="grayscale group-hover:grayscale-0 object-cover object-top transition duration-500 group-hover:scale-[1.03]"
                           sizes="(max-width: 768px) 100vw, 60vw"
                         />
                       ) : (

@@ -72,8 +72,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "Bringing Nigeria's first fully digital microinsurance products to market, from zero.",
     summary:
       "As Casava's sole designer, I was responsible for the end-to-end UX of their entire product suite, including the embedded insurance dashboard used by partner organisations. I designed the claims submission system, quote generation flow, customer profile and risk assessment interfaces, and payment options, while simultaneously building the design system that made consistent, scalable UI possible across the full platform.",
-    color: "bg-pink-50",
-    accentHex: "#ec4899",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     heroMockupImage: "/casava/hero-mockup.jpg",
     liveUrl: "https://casava.co",
     logo: "/logos/casava-logo.svg",
@@ -259,8 +259,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "Designing the path home for international students locked out of the US rental market.",
     summary:
       "At Kaabo, an AI-powered rental platform built for international students navigating the US housing market without a credit history, I redesigned the end-to-end renter experience: from profile setup and property discovery, through AI-assisted guidance and tour scheduling, to verified application submission. The result was a 40% reduction in average application time, a 30% drop in landlord administrative overhead, and a product that finally delivered on the promise Kaabo was founded to keep.",
-    color: "bg-gray-100",
-    accentHex: "#3667EB",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     mobileApp: true,
     heroImages: [
       "/kaabo/properties-1.png",
@@ -479,8 +479,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "The product was powerful. The problem was that nobody could tell. I spent 14 months making a blockchain infrastructure platform feel as clear as the technology behind it was sophisticated.",
     summary:
       "As the sole designer at Bitpowr (500 Global F'22) for 14 months, I redesigned a blockchain infrastructure platform that was losing users not because of what it could do, but because of how it communicated what it could do. I simplified the dashboard, rebuilt the onboarding experience, designed a DeFi staking feature from scratch, and translated technical blockchain language into plain financial terms, cutting churn by 25% and lifting adoption to 79% within three months of launch.",
-    color: "bg-amber-50",
-    accentHex: "#f59e0b",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     heroMockupImage: "/bitpowr/hero-mockup.jpg",
     tools: ["Figma", "Maze", "Hotjar", "Google Analytics"],
     platform: ["Web", "API Dashboard"],
@@ -579,8 +579,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "I chose to build the foundation before shipping a single screen. That decision slowed everything down, and it was the best call I made on this project.",
     summary:
       "Hydrogen, backed by Access Corporation, one of Nigeria's largest banking groups, was expanding its fintech platform across West and East Africa. I was brought in on contract to design two major products (Terminal Management System and HydrogenPay POS), build a multi-product design system from scratch, and present design rationale directly to the CEO, CPO, and Product Director, all within six months. The design system I built is still in active use today.",
-    color: "bg-yellow-50",
-    accentHex: "#ca8a04",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     tools: ["Figma", "FigJam", "Notion"],
     platform: ["Web", "Mobile", "POS Terminal"],
 
@@ -673,8 +673,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "Designing Nigeria's most accessible credit card, and the cash wallet that made it whole.",
     summary:
       "I joined CredPal as the sole product designer at a pivotal moment: the company was transitioning from a BNPL point-of-sale tool into a full consumer fintech platform. With no design infrastructure, no component library, and no prior design decisions to inherit, I built everything from the ground up, designing the end-to-end UX for CredPal's credit card system, cash wallet, and unified financial dashboard. The design foundations I laid became the base the product still runs on, even after the company raised $15M in 2022 and scaled to 350,000+ users.",
-    color: "bg-indigo-50",
-    accentHex: "#2356F6",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     mobileApp: true,
     heroImages: [
       "/credpal/credpal-dashboard.png",
@@ -896,8 +896,8 @@ export const caseStudies: CaseStudy[] = [
     tagline: "I designed the investment app I needed to exist. Then I designed it fifty-six times, until it was right.",
     summary:
       "There is a kind of wealth that hides in plain sight, patient, waiting, accessible to anyone with the discipline to reach for it. Most people don't reach. Not because they lack the means, but because the door is locked behind language: bid-ask spreads and portfolio allocations and P/E ratios, the private vocabulary of a system that never asked whether you understood it. In 2024, I built the door. Invester is a stock investment app, but what it really is, at its core, is a translation: the stock market, rendered human.",
-    color: "bg-emerald-950",
-    accentHex: "#2adb6f",
+    color: "bg-neutral-900",
+    accentHex: "#F5F5F5",
     mobileApp: true,
     heroImages: [
       "/invester/home-v1.png",

@@ -10,11 +10,11 @@ export default function ServiceBlueprint() {
   ];
 
   const lanes = [
-    { label: "Physical evidence", y: 70, h: 60, fill: "#fef3c7" },
-    { label: "Customer actions", y: 148, h: 60, fill: "#fff" },
-    { label: "Frontstage", y: 232, h: 60, fill: "#f0fdf4" },
-    { label: "Backstage", y: 330, h: 60, fill: "#eff6ff" },
-    { label: "Support processes", y: 420, h: 60, fill: "#faf5ff" },
+    { label: "Physical evidence", y: 70, h: 60, fill: "#1F1F1F" },
+    { label: "Customer actions", y: 148, h: 60, fill: "#1F1F1F" },
+    { label: "Frontstage", y: 232, h: 60, fill: "#1F1F1F" },
+    { label: "Backstage", y: 330, h: 60, fill: "#1F1F1F" },
+    { label: "Support processes", y: 420, h: 60, fill: "#1F1F1F" },
   ];
 
   const lineOfInteraction = 218;
@@ -76,17 +76,17 @@ export default function ServiceBlueprint() {
           internal interaction separate the lanes.
         </desc>
 
-        <rect width={w} height={h} fill="#f3ede6" rx="8" />
+        <rect width={w} height={h} fill="#111111" rx="8" />
 
         {/* Title */}
-        <text x="16" y="24" fill="#0a0a0a" fontSize="13" fontWeight="700" fontFamily="var(--font-playfair), serif">Service Blueprint — HydrogenPay POS</text>
-        <text x="16" y="40" fill="#78716c" fontSize="10" fontFamily="var(--font-inter), system-ui, sans-serif">Frontstage, backstage, and support processes across five service phases</text>
+        <text x="16" y="24" fill="#F5F5F5" fontSize="13" fontWeight="700" fontFamily="var(--font-playfair), serif">Service Blueprint — HydrogenPay POS</text>
+        <text x="16" y="40" fill="#A3A3A3" fontSize="10" fontFamily="var(--font-inter), system-ui, sans-serif">Frontstage, backstage, and support processes across five service phases</text>
 
         {/* Lane backgrounds */}
         {lanes.map((lane, i) => (
           <g key={i}>
             <rect x="80" y={lane.y} width={w - 100} height={lane.h} rx="4" fill={lane.fill} opacity="0.6" />
-            <text x="12" y={lane.y + lane.h / 2 + 4} fill="#78716c" fontSize="8" fontWeight="600" fontFamily="var(--font-inter), system-ui, sans-serif">
+            <text x="12" y={lane.y + lane.h / 2 + 4} fill="#A3A3A3" fontSize="8" fontWeight="600" fontFamily="var(--font-inter), system-ui, sans-serif">
               {lane.label.split("\n").map((line, li) => (
                 <tspan key={li} x="12" dy={li === 0 ? 0 : 11}>{line}</tspan>
               ))}
@@ -95,18 +95,18 @@ export default function ServiceBlueprint() {
         ))}
 
         {/* Lines of interaction / visibility / internal */}
-        <line x1="80" y1={lineOfInteraction} x2={w - 20} y2={lineOfInteraction} stroke="#dc2626" strokeWidth="1.5" strokeDasharray="8 4" />
-        <text x={w - 18} y={lineOfInteraction - 4} fill="#dc2626" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of interaction</text>
+        <line x1="80" y1={lineOfInteraction} x2={w - 20} y2={lineOfInteraction} stroke="#F5F5F5" strokeWidth="1.5" strokeDasharray="8 4" />
+        <text x={w - 18} y={lineOfInteraction - 4} fill="#F5F5F5" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of interaction</text>
 
-        <line x1="80" y1={lineOfVisibility} x2={w - 20} y2={lineOfVisibility} stroke="#2563eb" strokeWidth="1.5" strokeDasharray="8 4" />
-        <text x={w - 18} y={lineOfVisibility - 4} fill="#2563eb" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of visibility</text>
+        <line x1="80" y1={lineOfVisibility} x2={w - 20} y2={lineOfVisibility} stroke="#C4C4C4" strokeWidth="1.5" strokeDasharray="3 3" />
+        <text x={w - 18} y={lineOfVisibility - 4} fill="#C4C4C4" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of visibility</text>
 
-        <line x1="80" y1={lineOfInternal} x2={w - 20} y2={lineOfInternal} stroke="#7c3aed" strokeWidth="1.5" strokeDasharray="8 4" />
-        <text x={w - 18} y={lineOfInternal - 4} fill="#7c3aed" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of internal interaction</text>
+        <line x1="80" y1={lineOfInternal} x2={w - 20} y2={lineOfInternal} stroke="#A3A3A3" strokeWidth="1.5" strokeDasharray="12 3 2 3" />
+        <text x={w - 18} y={lineOfInternal - 4} fill="#A3A3A3" fontSize="8" fontFamily="var(--font-inter), system-ui, sans-serif" textAnchor="end">Line of internal interaction</text>
 
         {/* Column headers */}
         {cols.map((col, i) => (
-          <text key={i} x={col.x} y="58" textAnchor="middle" fill="#0a0a0a" fontSize="10" fontWeight="700" fontFamily="var(--font-inter), system-ui, sans-serif">
+          <text key={i} x={col.x} y="58" textAnchor="middle" fill="#F5F5F5" fontSize="10" fontWeight="700" fontFamily="var(--font-inter), system-ui, sans-serif">
             {col.label.split("\n").map((line, li) => (
               <tspan key={li} x={col.x} dy={li === 0 ? 0 : 12}>{line}</tspan>
             ))}
@@ -118,7 +118,7 @@ export default function ServiceBlueprint() {
           const nextX = cols[i + 1].x;
           const midY = 178;
           return (
-            <line key={i} x1={col.x + 50} y1={midY} x2={nextX - 50} y2={midY} stroke="#ca8a04" strokeWidth="1.5" markerEnd="url(#bpArrow)" />
+            <line key={i} x1={col.x + 50} y1={midY} x2={nextX - 50} y2={midY} stroke="#FFFFFF" strokeWidth="1.5" markerEnd="url(#bpArrow)" />
           );
         })}
 
@@ -132,7 +132,7 @@ export default function ServiceBlueprint() {
               x={col.x}
               y={lane.y + lane.h / 2 + 4}
               textAnchor="middle"
-              fill="#0a0a0a"
+              fill="#F5F5F5"
               fontSize="9"
               fontFamily="var(--font-inter), system-ui, sans-serif"
             >
@@ -151,7 +151,7 @@ export default function ServiceBlueprint() {
                 y1={lane.y + lane.h + 2}
                 x2={col.x}
                 y2={lanes[li + 1].y - 2}
-                stroke="#d6d3d1"
+                stroke="#404040"
                 strokeWidth="1"
                 strokeDasharray="2 2"
               />
@@ -161,7 +161,7 @@ export default function ServiceBlueprint() {
 
         <defs>
           <marker id="bpArrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-            <path d="M0,0 L8,3 L0,6" fill="#ca8a04" />
+            <path d="M0,0 L8,3 L0,6" fill="#FFFFFF" />
           </marker>
         </defs>
       </svg>

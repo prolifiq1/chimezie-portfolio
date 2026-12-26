@@ -10,7 +10,7 @@ export default function NotFound() {
       <p className="text-muted mb-8">This page doesn't exist.</p>
       <Link
         href="/"
-        className="font-mono text-sm bg-ink text-white px-6 py-3 hover:bg-gray-800 transition-colors"
+        className="font-mono text-sm bg-ink text-black px-6 py-3 hover:bg-white/85 transition-colors"
       >
         ← Back home
       </Link>

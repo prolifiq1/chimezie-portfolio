@@ -151,24 +151,24 @@ export default function ResumePage() {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="bg-[var(--bg)] min-h-screen">
       <Nav />
 
       {/* Header */}
       <div className="max-w-[1400px] mx-auto px-6 md:px-10 pt-32 pb-12">
         <div className="md:flex md:items-end md:justify-between gap-8">
           <div>
-            <h1 className="hero-line hero-line-2 text-[clamp(40px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-black mb-4">
+            <h1 className="hero-line hero-line-2 text-[clamp(40px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-white mb-4">
               RÉSUMÉ
             </h1>
-            <p className="hero-line hero-line-3 text-lg text-black/40">
+            <p className="hero-line hero-line-3 text-lg text-white/60">
               Senior Product Designer · United Kingdom
             </p>
           </div>
           <div className="hero-line hero-line-4 mt-8 md:mt-0 flex flex-wrap gap-3">
             <a
               href="mailto:prolifiqmexie@gmail.com"
-              className="text-sm text-black/50 border border-black/15 rounded-full px-5 py-2.5 hover:border-black/40 hover:text-black transition-colors"
+              className="text-sm text-white/70 border border-white/25 rounded-full px-5 py-2.5 hover:border-white/40 hover:text-white transition-colors"
             >
               Email
             </a>
@@ -176,13 +176,13 @@ export default function ResumePage() {
               href="https://www.linkedin.com/in/onuchukwu-joseph-589912148"
               target="_blank"
               rel="noopener noreferrer"
-              className="text-sm text-black/50 border border-black/15 rounded-full px-5 py-2.5 hover:border-black/40 hover:text-black transition-colors"
+              className="text-sm text-white/70 border border-white/25 rounded-full px-5 py-2.5 hover:border-white/40 hover:text-white transition-colors"
             >
               LinkedIn
             </a>
             <button
               onClick={() => window.print()}
-              className="text-sm font-medium text-white bg-black rounded-full px-5 py-2.5 hover:bg-black/80 transition-colors"
+              className="text-sm font-medium text-black bg-white rounded-full px-5 py-2.5 hover:bg-white/85 transition-colors"
             >
               Download PDF
             </button>
@@ -190,17 +190,17 @@ export default function ResumePage() {
         </div>
 
         {/* Profile */}
-        <div className="hero-line hero-line-5 mt-12 border-t border-black/10 pt-10">
-          <h2 className="text-lg text-black/30 mb-6">profile.</h2>
-          <p className="text-lg md:text-xl italic text-justified leading-relaxed text-black max-w-3xl">
+        <div className="hero-line hero-line-5 mt-12 border-t border-white/15 pt-10">
+          <h2 className="text-lg text-white/50 mb-6">profile.</h2>
+          <p className="text-lg md:text-xl italic text-justified leading-relaxed text-white max-w-3xl">
             Senior Product Designer with 5+ years designing fintech, mobility, crypto, and consumer products across Nigeria and the UK. I bridge the gap between product strategy and pixel-perfect execution, leading design from ambiguous problem to shipped feature. MSc Artificial Intelligence and Data Science (Distinction), University of Hull.
           </p>
         </div>
       </div>
 
       {/* Experience */}
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-black/10">
-        <h2 className="text-lg text-black/30 mb-12">experience.</h2>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-white/15">
+        <h2 className="text-lg text-white/50 mb-12">experience.</h2>
 
         <div className="space-y-14">
           {experience.map((job, i) => (
@@ -210,19 +210,19 @@ export default function ResumePage() {
               style={{ transitionDelay: `${Math.min(i * 0.08, 0.4)}s` }}
             >
               <div className="mb-3 md:mb-0">
-                <p className="text-sm text-black/30">{job.period}</p>
-                <p className="text-xs text-black/20">{job.type} · {job.location}</p>
+                <p className="text-sm text-white/50">{job.period}</p>
+                <p className="text-xs text-white/50">{job.type} · {job.location}</p>
               </div>
               <div>
                 <div className="flex items-baseline gap-3 mb-3 flex-wrap">
-                  <h3 className="font-bold text-black text-lg">{job.role}</h3>
-                  <span className="text-sm text-black/40">@ {job.company}</span>
+                  <h3 className="font-bold text-white text-lg">{job.role}</h3>
+                  <span className="text-sm text-white/60">@ {job.company}</span>
                 </div>
-                <p className="text-sm italic text-black/50 leading-relaxed mb-4">{job.description}</p>
+                <p className="text-sm italic text-white/70 leading-relaxed mb-4">{job.description}</p>
                 <ul className="space-y-2">
                   {job.bullets.map((bullet, b) => (
-                    <li key={b} className="flex items-start gap-3 text-sm text-black">
-                      <span className="mt-0.5 text-black/20 flex-shrink-0">—</span>
+                    <li key={b} className="flex items-start gap-3 text-sm text-white">
+                      <span className="mt-0.5 text-white/50 flex-shrink-0">—</span>
                       {bullet}
                     </li>
                   ))}
@@ -234,8 +234,8 @@ export default function ResumePage() {
       </div>
 
       {/* Education */}
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-black/10">
-        <h2 className="text-lg text-black/30 mb-12">education.</h2>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-white/15">
+        <h2 className="text-lg text-white/50 mb-12">education.</h2>
 
         <div className="space-y-8">
           {education.map((edu, i) => (
@@ -245,16 +245,16 @@ export default function ResumePage() {
               style={{ transitionDelay: `${i * 0.1}s` }}
             >
               <div className="flex items-baseline gap-3 mb-2 md:mb-0">
-                <p className="text-sm text-black/30">{edu.period}</p>
+                <p className="text-sm text-white/50">{edu.period}</p>
                 {edu.note && (
-                  <span className="text-xs text-white bg-black rounded-full px-3 py-0.5">
+                  <span className="text-xs text-black bg-white rounded-full px-3 py-0.5">
                     {edu.note}
                   </span>
                 )}
               </div>
               <div>
-                <h3 className="font-bold text-black mb-1">{edu.degree}</h3>
-                <p className="text-sm text-black/40">{edu.institution} · {edu.location}</p>
+                <h3 className="font-bold text-white mb-1">{edu.degree}</h3>
+                <p className="text-sm text-white/60">{edu.institution} · {edu.location}</p>
               </div>
             </div>
           ))}
@@ -262,18 +262,18 @@ export default function ResumePage() {
       </div>
 
       {/* Skills */}
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-black/10">
-        <h2 className="text-lg text-black/30 mb-12">skills & tools.</h2>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-white/15">
+        <h2 className="text-lg text-white/50 mb-12">skills & tools.</h2>
 
         <div className="reveal grid md:grid-cols-2 gap-6">
           {skills.map((group) => (
             <div key={group.category} className="bg-surface rounded-2xl p-8">
-              <p className="text-sm text-black/30 mb-4">{group.category}</p>
+              <p className="text-sm text-white/50 mb-4">{group.category}</p>
               <div className="flex flex-wrap gap-2">
                 {group.items.map((item) => (
                   <span
                     key={item}
-                    className="text-sm text-black border border-black/10 rounded-full px-4 py-1.5"
+                    className="text-sm text-white border border-white/15 rounded-full px-4 py-1.5"
                   >
                     {item}
                   </span>

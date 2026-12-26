@@ -308,3 +308,46 @@ body::before {
   height: 1px;
   background: linear-gradient(90deg, transparent, var(--border), transparent);
 }
+
+/* ---- Print (résumé "Download PDF"): black on white, nothing hidden ---- */
+@media print {
+  :root {
+    --bg: #FFFFFF;
+    --ink: #000000;
+    --surface: #FFFFFF;
+  }
+
+  *,
+  *::before,
+  *::after {
+    color: #000 !important;
+    background: transparent !important;
+    border-color: #CCC !important;
+    animation: none !important;
+    transition: none !important;
+  }
+
+  html,
+  body {
+    background: #FFF !important;
+  }
+
+  header.fixed {
+    position: absolute !important; /* first page only */
+  }
+
+  body::before,
+  .menu-overlay,
+  .sidebar-text,
+  footer,
+  button {
+    display: none !important;
+  }
+
+  .reveal,
+  .hero-line,
+  .hero-animate {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}

@@ -96,7 +96,7 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
         {/* Header */}
         <div className="reveal mb-8">
           {cs.logo && (
-            <Image src={cs.logo} alt={cs.company} width={40} height={40} className="mb-4 rounded-lg" />
+            <Image src={cs.logo} alt={cs.company} width={40} height={40} className="grayscale mb-4 rounded-lg" />
           )}
           <h1 className="text-[clamp(32px,5vw,52px)] font-bold tracking-[-0.02em] text-[var(--ink)] leading-[1.1] mb-4">
             {cs.tagline}
@@ -386,7 +386,7 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
                     href={cs.liveUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 bg-white text-white text-[13px] font-medium rounded-full hover:bg-white/90 transition-colors"
+                    className="inline-flex items-center gap-2 mt-6 px-5 py-2.5 bg-white text-black text-[13px] font-medium rounded-full hover:bg-white/85 transition-colors"
                   >
                     View live project
                     <svg width="12" height="12" viewBox="0 0 12 12" fill="none">
@@ -431,9 +431,9 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
                       className="group relative block overflow-hidden rounded-xl aspect-[16/10]"
                     >
                       {other.heroMockupImage ? (
-                        <Image src={other.heroMockupImage} alt={other.company} fill className="object-cover transition-transform duration-500 group-hover:scale-105" sizes="50vw" />
+                        <Image src={other.heroMockupImage} alt={other.company} fill className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-105" sizes="50vw" />
                       ) : other.heroImages && other.heroImages.length > 0 ? (
-                        <Image src={other.heroImages[0]} alt={other.company} fill className="object-cover object-top transition-transform duration-500 group-hover:scale-105" sizes="50vw" />
+                        <Image src={other.heroImages[0]} alt={other.company} fill className="grayscale group-hover:grayscale-0 object-cover object-top transition duration-500 group-hover:scale-105" sizes="50vw" />
                       ) : (
                         <div className={`${other.color} w-full h-full`} />
                       )}

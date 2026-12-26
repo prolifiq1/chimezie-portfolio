@@ -95,15 +95,15 @@ export default function ReviewsPage() {
   }, []);
 
   return (
-    <div className="bg-white min-h-screen">
+    <div className="bg-[var(--bg)] min-h-screen">
       <Nav />
 
       {/* Hero */}
       <div className="max-w-[1400px] mx-auto px-6 md:px-10 pt-32 pb-16">
-        <h1 className="hero-line hero-line-2 text-[clamp(40px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-black mb-6">
+        <h1 className="hero-line hero-line-2 text-[clamp(40px,10vw,120px)] font-black leading-[0.9] tracking-[-0.03em] text-white mb-6">
           REVIEWS
         </h1>
-        <p className="hero-line hero-line-3 text-lg md:text-xl italic text-justified text-black max-w-xl leading-relaxed">
+        <p className="hero-line hero-line-3 text-lg md:text-xl italic text-justified text-white max-w-xl leading-relaxed">
           Collected from direct managers, product leads, and engineering counterparts across Casava, Kaabo, Bitpowr, Hydrogen, CredPal, and Payfi.
         </p>
       </div>
@@ -113,16 +113,16 @@ export default function ReviewsPage() {
         <div className="hero-line hero-line-4 grid grid-cols-2 md:grid-cols-4 gap-4">
           {stats.map((stat) => (
             <div key={stat.label} className="bg-surface rounded-2xl p-6 text-center">
-              <p className="text-4xl md:text-5xl font-black text-black mb-1">{stat.value}</p>
-              <p className="text-sm text-black/40">{stat.label}</p>
+              <p className="text-4xl md:text-5xl font-black text-white mb-1">{stat.value}</p>
+              <p className="text-sm text-white/60">{stat.label}</p>
             </div>
           ))}
         </div>
       </div>
 
       {/* Reviews Grid */}
-      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-black/10">
-        <h2 className="text-lg text-black/30 mb-12">recommendations.</h2>
+      <div className="max-w-[1400px] mx-auto px-6 md:px-10 py-20 md:py-28 border-t border-white/15">
+        <h2 className="text-lg text-white/50 mb-12">recommendations.</h2>
 
         <div className="grid md:grid-cols-2 gap-6">
           {reviews.map((review, i) => (
@@ -134,29 +134,29 @@ export default function ReviewsPage() {
               {/* Stars */}
               <div className="flex gap-0.5 mb-4">
                 {Array.from({ length: review.rating }).map((_, s) => (
-                  <span key={s} className="text-black text-sm">&#9733;</span>
+                  <span key={s} className="text-white text-sm">&#9733;</span>
                 ))}
               </div>
 
               {/* Highlight */}
-              <p className="text-xs text-black/30 border border-black/10 rounded-full px-3 py-1 self-start mb-5">
+              <p className="text-xs text-white/50 border border-white/15 rounded-full px-3 py-1 self-start mb-5">
                 {review.highlight}
               </p>
 
               {/* Body */}
-              <blockquote className="text-sm italic text-black/60 leading-relaxed flex-1 mb-8">
+              <blockquote className="text-sm italic text-white/75 leading-relaxed flex-1 mb-8">
                 &ldquo;{review.body}&rdquo;
               </blockquote>
 
               {/* Reviewer */}
-              <div className="border-t border-black/8 pt-5">
+              <div className="border-t border-white/15 pt-5">
                 <div className="flex items-start justify-between gap-4">
                   <div>
-                    <p className="font-bold text-black text-sm">{review.name}</p>
-                    <p className="text-xs text-black/40 mt-0.5">{review.role} · {review.company}</p>
-                    <p className="text-xs text-black/20 mt-1">{review.relationship}</p>
+                    <p className="font-bold text-white text-sm">{review.name}</p>
+                    <p className="text-xs text-white/60 mt-0.5">{review.role} · {review.company}</p>
+                    <p className="text-xs text-white/50 mt-1">{review.relationship}</p>
                   </div>
-                  <p className="text-xs text-black/30 flex-shrink-0">{review.date}</p>
+                  <p className="text-xs text-white/50 flex-shrink-0">{review.date}</p>
                 </div>
               </div>
             </article>

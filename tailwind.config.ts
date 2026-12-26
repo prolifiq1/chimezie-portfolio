@@ -5,6 +5,7 @@ const config: Config = {
     "./pages/**/*.{js,ts,jsx,tsx,mdx}",
     "./components/**/*.{js,ts,jsx,tsx,mdx}",
     "./app/**/*.{js,ts,jsx,tsx,mdx}",
+    "./lib/**/*.{js,ts}",
   ],
   theme: {
     extend: {
@@ -14,11 +15,11 @@ const config: Config = {
         mono: ["var(--font-mono)", "monospace"],
       },
       colors: {
-        ink: "#000000",
-        muted: "#999999",
-        border: "#e5e7eb",
-        surface: "#f5f5f5",
-        dark: "#000000",
+        ink: "#F5F5F5",
+        muted: "#777777",
+        border: "#222222",
+        surface: "#111111",
+        dark: "#F5F5F5",
       },
       animation: {
         "fade-up": "fadeUp 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards",
