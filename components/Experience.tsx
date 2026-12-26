@@ -90,7 +90,7 @@ export default function Experience() {
 
       <div className="reveal flex flex-wrap gap-6 mt-12">
         <a
-          href="https://www.linkedin.com/in/josephchimezie/"
+          href="https://www.linkedin.com/in/onuchukwu-joseph-589912148/"
           target="_blank"
           rel="noopener noreferrer"
           className="inline-flex items-center gap-2 text-sm font-medium text-[var(--accent)] hover:underline"

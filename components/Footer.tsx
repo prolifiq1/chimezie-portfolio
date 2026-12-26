@@ -17,7 +17,7 @@ export default function Footer() {
             About
           </Link>
           <a
-            href="https://www.linkedin.com/in/josephchimezie"
+            href="https://www.linkedin.com/in/onuchukwu-joseph-589912148"
             target="_blank"
             rel="noopener noreferrer"
             className="hover:text-[var(--muted)] transition-colors"
