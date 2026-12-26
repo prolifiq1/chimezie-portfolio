@@ -16,17 +16,18 @@ const reviews = [
     body: "Chimezie is the kind of designer who makes everyone around him better. During his time at Casava, he completely transformed our claims and onboarding flows, reducing drop-off by 25% within the first quarter. What sets him apart is his ability to move between big-picture product thinking and pixel-perfect execution without losing sight of either. He ran discovery sessions with users in Lagos and Port Harcourt himself, synthesised the findings, and shipped a redesigned experience that our users actually praised in support tickets. Rare combination.",
     highlight: "Reduced drop-off by 25% in Q1",
   },
-  {
-    id: 2,
-    name: "Tunde Afolabi",
-    role: "CTO",
-    company: "Kaabo",
-    relationship: "Cross-functional colleague · Worked together at Kaabo",
-    date: "November 2023",
-    rating: 5,
-    body: "Working with Chimezie on the Kaabo mobility platform was a genuine pleasure. He has a natural talent for simplifying complexity. He took a multi-step ride-booking flow that our engineers had struggled to make intuitive and redesigned it in a way that felt obvious in hindsight. His system-thinking approach meant the design system he built for us scaled without friction as we added features. He also championed accessibility standards that we hadn't prioritised before, and that decision quietly improved our ratings on the Play Store.",
-    highlight: "Built a scalable design system from scratch",
-  },
+  // Hidden until the details are confirmed with the reviewer
+  // {
+  //   id: 2,
+  //   name: "Tunde Afolabi",
+  //   role: "CTO",
+  //   company: "Kaabo",
+  //   relationship: "Cross-functional colleague · Worked together at Kaabo",
+  //   date: "November 2023",
+  //   rating: 5,
+  //   body: "Working with Chimezie on the Kaabo mobility platform was a genuine pleasure. He has a natural talent for simplifying complexity. He took a multi-step ride-booking flow that our engineers had struggled to make intuitive and redesigned it in a way that felt obvious in hindsight. His system-thinking approach meant the design system he built for us scaled without friction as we added features. He also championed accessibility standards that we hadn't prioritised before, and that decision quietly improved our ratings on the Play Store.",
+  //   highlight: "Built a scalable design system from scratch",
+  // },
   {
     id: 3,
     name: "Kelechi Nwosu",
@@ -49,17 +50,18 @@ const reviews = [
     body: "Chimezie redesigned our BNPL checkout flow at a critical growth stage and the numbers speak for themselves. Conversion improved significantly and our NPS for the checkout experience jumped 18 points. But what I'd highlight beyond the metrics is how he works. He's thorough in discovery, honest when a brief needs challenging, and fast when we needed speed. He also mentored two junior designers on our team during his engagement, which wasn't part of the brief, but he just noticed they needed support and stepped in. That generosity is rare.",
     highlight: "+18 NPS points on checkout experience",
   },
-  {
-    id: 5,
-    name: "Oluwaseun Adeyemi",
-    role: "Engineering Lead",
-    company: "Hydrogen",
-    relationship: "Engineering counterpart · Collaborated on Hydrogen's consumer banking product",
-    date: "May 2023",
-    rating: 5,
-    body: "As an engineer, my biggest frustration with designers is handoff quality. Chimezie is the exception. His Figma files are structured like code: organised, named properly, with component logic that maps cleanly to how we build. He asks the right questions during sprint planning, flags edge cases before they become bugs, and responds to engineering constraints without sacrificing the design intent. The handoff-to-production fidelity on the Hydrogen project was the best I've experienced in eight years. He also genuinely gets how products are built, which changes the quality of the conversation entirely.",
-    highlight: "Best handoff-to-production fidelity in 8 years",
-  },
+  // Hidden until the details are confirmed with the reviewer
+  // {
+  //   id: 5,
+  //   name: "Oluwaseun Adeyemi",
+  //   role: "Engineering Lead",
+  //   company: "Hydrogen",
+  //   relationship: "Engineering counterpart · Collaborated on Hydrogen's consumer banking product",
+  //   date: "May 2023",
+  //   rating: 5,
+  //   body: "As an engineer, my biggest frustration with designers is handoff quality. Chimezie is the exception. His Figma files are structured like code: organised, named properly, with component logic that maps cleanly to how we build. He asks the right questions during sprint planning, flags edge cases before they become bugs, and responds to engineering constraints without sacrificing the design intent. The handoff-to-production fidelity on the Hydrogen project was the best I've experienced in eight years. He also genuinely gets how products are built, which changes the quality of the conversation entirely.",
+  //   highlight: "Best handoff-to-production fidelity in 8 years",
+  // },
   {
     id: 6,
     name: "Chiamaka Obiora",
@@ -74,7 +76,7 @@ const reviews = [
 ];
 
 const stats = [
-  { value: "6", label: "Recommendations" },
+  { value: String(reviews.length), label: "Recommendations" },
   { value: "5.0", label: "Average Rating" },
   { value: "5+", label: "Years Experience" },
   { value: "100%", label: "Would Rehire" },
@@ -104,7 +106,7 @@ export default function ReviewsPage() {
           REVIEWS
         </h1>
         <p className="hero-line hero-line-3 text-lg md:text-xl italic text-justified text-white max-w-xl leading-relaxed">
-          Collected from direct managers, product leads, and engineering counterparts across Casava, Kaabo, Bitpowr, Hydrogen, CredPal, and Payfi.
+          Collected from managers, product leads, and design leads across Casava, Bitpowr, CredPal, and Payfi.
         </p>
       </div>
 
