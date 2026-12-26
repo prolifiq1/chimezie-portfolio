@@ -312,7 +312,7 @@ export default function MePage() {
 
         {/* Football Featured */}
         <div className="reveal mb-3 rounded-2xl overflow-hidden">
-          <div className="relative grid md:grid-cols-[3fr_2fr] min-h-[420px]" style={{ background: "#0a0a0a" }}>
+          <div className="relative grid md:grid-cols-[3fr_2fr] md:min-h-[540px]" style={{ background: "#0a0a0a" }}>
             <div className="absolute inset-0 flex items-center justify-center pointer-events-none opacity-[0.04]">
               <Image src={IMAGES.mufcCrest} alt="" width={400} height={400} className="grayscale object-contain" />
             </div>
@@ -337,8 +337,8 @@ export default function MePage() {
                 </div>
               </div>
             </div>
-            <div className="relative min-h-72 md:min-h-full overflow-hidden">
-              <Image src={IMAGES.bruno} alt="Bruno Fernandes" fill className="object-cover object-top grayscale" sizes="(max-width: 768px) 100vw, 33vw" />
+            <div className="relative aspect-square md:aspect-auto md:min-h-full overflow-hidden">
+              <Image src={IMAGES.bruno} alt="Bruno Fernandes" fill className="object-cover object-top grayscale" sizes="(max-width: 768px) 100vw, 40vw" />
               <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, rgba(0,0,0,0.25) 0%, transparent 60%)" }} />
               <div className="absolute inset-0" style={{ background: "linear-gradient(to right, #0a0a0a 0%, transparent 30%)" }} />
               <div className="absolute bottom-6 right-6 text-right">
