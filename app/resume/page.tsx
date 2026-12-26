@@ -6,96 +6,91 @@ import Footer from "@/components/Footer";
 
 const experience = [
   {
-    role: "Senior UI/UX Designer",
-    company: "Kaabo",
-    type: "Full-time",
-    location: "Remote",
-    period: "Nov 2023 – Aug 2025",
-    description: "Leading product design for a sustainable urban mobility platform. Owning end-to-end design from discovery to delivery: user research, information architecture, interaction design, and design system stewardship.",
-    bullets: [
-      "Redesigned the ride-booking flow, reducing booking friction by 35% in usability testing",
-      "Built and maintained a scalable design system used across iOS, Android and web surfaces",
-      "Championed WCAG 2.1 accessibility standards, improving Play Store rating from 3.6 to 4.2",
-      "Led weekly design critiques and mentored a junior designer to independence within 3 months",
-    ],
-  },
-  {
     role: "Senior Product Designer",
     company: "Casava",
-    type: "Full-time contract",
-    location: "Lagos, Nigeria (Remote)",
-    period: "2023 – 2025",
-    description: "Embedded product designer on Casava's embedded insurance platform. Responsible for the full UX of claims, onboarding, and policy management flows.",
+    type: "",
+    location: "Lagos, Nigeria · Hybrid",
+    period: "Nov 2023 – Oct 2025",
+    description: "Consumer microinsurance. Sole designer who conceptualised and shipped the entire consumer product suite from zero, including Bloom and Nectar, the fastest-adopted products in the portfolio.",
     bullets: [
-      "Redesigned onboarding and claims flows, reducing drop-off by 25% within Q1 of launch",
-      "Conducted contextual inquiry sessions with users across Lagos and Port Harcourt",
-      "Delivered a component library and documentation adopted by 3 engineering squads",
-      "Collaborated directly with the Head of Product on OKRs and feature prioritisation",
+      "Designed microinsurance journeys for customers who had never held insurance of any kind, rebuilding the flow around what users believed was happening rather than around the policy document",
+      "Built the design system from scratch: components, typography, tokens, illustrations and micro-interactions",
+      "Led discovery, competitive benchmarking and ideation workshops with low-income user segments, and shipped regulator-approved flows alongside engineers and compliance colleagues",
     ],
   },
   {
     role: "Product Designer",
-    company: "Bitpowr",
-    type: "Contract",
-    location: "Remote",
-    period: "Jan 2023 – Jun 2024",
-    description: "Designed the consumer-facing and developer-facing interfaces for Bitpowr's crypto infrastructure platform, including wallet management, staking, and API key dashboards.",
+    company: "Kaabo",
+    type: "",
+    location: "Los Angeles · Remote",
+    period: "Oct 2024 – Oct 2025",
+    description: "Rental payments and matching for international students without a United States credit score.",
     bullets: [
-      "Designed wallet and staking UIs rated as the clearest in space in moderated user tests",
-      "Simplified complex DeFi concepts into accessible flows for non-technical users",
-      "Delivered annotated specs and interactive prototypes that reduced back-and-forth with engineering by 40%",
+      "Reduced average rental application time by 40% by redesigning the renter profile and landlord matching flow",
+      "Improved the landlord dashboard, automating property management workflows and cutting administrative overhead by 30%",
+      "Ran usability testing with two stakeholder groups whose interests were partly opposed, iterating on observed behaviour rather than stated preference",
+    ],
+  },
+  {
+    role: "Product Designer",
+    company: "Faramove",
+    type: "",
+    location: "Lagos, Nigeria · Remote",
+    period: "May 2023 – Aug 2025",
+    description: "Logistics. Founded and led the organisation's first design system, serving six or more products and cutting handoff time by 40%.",
+    bullets: [
+      "Secured adoption from teams that did not report to me through documentation, open critique and persistent follow-up",
+      "Improved implementation efficiency by 55% by standardising reusable interface patterns, and cut product development time by 30% through tighter design and engineering collaboration",
+      "Drove a 40% increase in user engagement through iterative redesign of booking and tracking flows",
     ],
   },
   {
     role: "Senior Product Designer",
     company: "Hydrogen",
-    type: "Full-time contract",
+    type: "Contract",
     location: "Lagos, Nigeria",
-    period: "2023 – 2025",
-    description: "Consumer banking product design for Hydrogen's neobank. Covered account opening, transfers, savings, and bill payments across mobile and web.",
+    period: "Mar 2023 – Sep 2023",
+    description: "Regulated payments. Owned the experience for a payments platform expanding into more than ten international markets, balancing local payment behaviour against one coherent product.",
     bullets: [
-      "Achieved best handoff-to-production fidelity in the engineering lead's 8-year career",
-      "Structured Figma files with component logic mirroring engineering architecture",
-      "Delivered responsive web banking surfaces alongside the core mobile app",
+      "Designed the Terminal Management System and the HydrogenPay point-of-sale experience",
+      "Architected a multi-product design system spanning web and mobile",
+      "Presented rationale and evidence to senior leadership and secured sign-off under tight delivery timelines",
     ],
   },
   {
     role: "Product Designer",
-    company: "CredPal",
-    type: "Contract",
-    location: "Lagos, Nigeria",
-    period: "Nov 2021 – Mar 2022",
-    description: "Redesigned the buy-now-pay-later checkout flow and merchant dashboard for CredPal's consumer credit product.",
+    company: "Bitpowr (500 Global F'22)",
+    type: "",
+    location: "Delaware",
+    period: "May 2022 – Jul 2023",
+    description: "Delivered a full redesign of blockchain infrastructure tooling for business users: wallet management, transaction monitoring and decentralised finance tooling for teams without blockchain expertise.",
     bullets: [
-      "Improved BNPL checkout conversion rate significantly post-launch",
-      "Increased checkout NPS by 18 points following redesign",
-      "Mentored two junior designers on the team outside the scope of the brief",
+      "Churn fell 25% and adoption reached 79% within three months",
+      "Organic search traffic rose 25% and mobile session duration 20%",
+      "Designed and launched a staking feature projected to drive 16% or more revenue growth",
     ],
   },
   {
     role: "Product Designer",
     company: "Payfi (Techstars '23)",
-    type: "Full-time",
-    location: "Lagos, Nigeria",
-    period: "Mar 2022 – Aug 2024",
-    description: "Early product designer at Payfi, a B2B payment infrastructure startup. Covered the full product surface from onboarding to reconciliation dashboards.",
+    type: "",
+    location: "Toronto",
+    period: "Feb 2022 – Dec 2024",
+    description: "Consumer lending and payments. Owned end-to-end design of the mobile and web application, contributing to the company's Techstars 2023 acceptance.",
     bullets: [
-      "Designed MVP to launch across mobile and web within a tight 10-week timeline",
-      "Established design process and tooling (Figma, Notion, Loom) from scratch",
-      "Partnered directly with founders on product strategy during Techstars accelerator",
+      "Designed onboarding, transaction and dashboard flows optimised for simplicity in a regulated consumer lending and payments context",
     ],
   },
   {
-    role: "UI/UX Designer",
-    company: "Faramove",
-    type: "Full-time",
+    role: "Product Designer",
+    company: "CredPal",
+    type: "",
     location: "Lagos, Nigeria",
-    period: "2022 – 2024",
-    description: "First product designer at Faramove, a last-mile logistics platform. Built the complete design foundation: brand identity, design system, driver app, and merchant portal.",
+    period: "Nov 2021 – Mar 2022",
+    description: "Consumer credit. Joined as lead designer at an early-stage fintech with no prior design infrastructure and full experience ownership.",
     bullets: [
-      "Designed driver and customer apps from zero, shipped to 5,000+ users at launch",
-      "Created the visual identity and brand system still in use today",
-      "Ran user testing with Lagos-based drivers to validate routing and status-tracking flows",
+      "Designed the credit card and cash wallet experience end to end",
+      "Established the components, flows and patterns that subsequent designers scaled on",
     ],
   },
 ];
@@ -104,15 +99,22 @@ const education = [
   {
     degree: "MSc Artificial Intelligence and Data Science (Distinction)",
     institution: "University of Hull",
-    location: "Hull, United Kingdom",
-    period: "2025",
+    location: "United Kingdom",
+    period: "2025 – 2026",
     note: "Completed",
   },
   {
-    degree: "BEng, Engineering",
+    degree: "UI and UX Design Certificate",
+    institution: "Interaction Design Foundation",
+    location: "",
+    period: "2021 – 2022",
+    note: null,
+  },
+  {
+    degree: "BEng Petroleum Engineering (2:1 Honours)",
     institution: "University of Benin",
-    location: "Benin City, Nigeria",
-    period: "2013 – 2018",
+    location: "Nigeria",
+    period: "2015 – 2021",
     note: null,
   },
 ];
@@ -120,19 +122,19 @@ const education = [
 const skills = [
   {
     category: "Core Design",
-    items: ["Product Strategy", "User Research", "Interaction Design", "Visual Design", "Prototyping", "Usability Testing", "Information Architecture", "Design Systems"],
+    items: ["End-to-end Experience Ownership", "Information Architecture", "Interface Design", "Design Systems", "User Research", "Usability Testing", "Stakeholder Workshops"],
   },
   {
     category: "Tools",
-    items: ["Figma", "FigJam", "Framer", "Maze", "Zeplin", "Notion", "Jira", "Loom"],
+    items: ["Figma", "FigJam", "Maze", "UserTesting", "Notion", "Jira"],
   },
   {
-    category: "Domains",
-    items: ["Fintech", "Crypto / DeFi", "Mobility", "InsurTech", "eCommerce", "B2B SaaS", "Consumer Mobile"],
+    category: "Accessibility",
+    items: ["WCAG 2.1 AA", "Screen reader testing", "Accessible components", "GOV.UK Design System"],
   },
   {
-    category: "Emerging",
-    items: ["AI-assisted design", "Behavioral analytics", "Accessibility (WCAG 2.1)", "Data visualisation"],
+    category: "Analytics",
+    items: ["Python", "SQL", "Power BI"],
   },
 ];
 
@@ -193,7 +195,7 @@ export default function ResumePage() {
         <div className="hero-line hero-line-5 mt-12 border-t border-white/15 pt-10">
           <h2 className="text-lg text-white/50 mb-6">profile.</h2>
           <p className="text-lg md:text-xl italic text-justified leading-relaxed text-white max-w-3xl">
-            Senior Product Designer with 5+ years designing fintech, mobility, crypto, and consumer products across Nigeria and the UK. I bridge the gap between product strategy and pixel-perfect execution, leading design from ambiguous problem to shipped feature. MSc Artificial Intelligence and Data Science (Distinction), University of Hull.
+            Senior Product Designer with five years in regulated financial services, where a confusing interface is a compliance problem and not only a usability one. I design for comprehension first, because in fintech the hard problem is almost never the interface. MSc in Artificial Intelligence and Data Science with Distinction, University of Hull.
           </p>
         </div>
       </div>
@@ -211,7 +213,7 @@ export default function ResumePage() {
             >
               <div className="mb-3 md:mb-0">
                 <p className="text-sm text-white/50">{job.period}</p>
-                <p className="text-xs text-white/50">{job.type} · {job.location}</p>
+                <p className="text-xs text-white/50">{[job.type, job.location].filter(Boolean).join(" · ")}</p>
               </div>
               <div>
                 <div className="flex items-baseline gap-3 mb-3 flex-wrap">
@@ -254,7 +256,7 @@ export default function ResumePage() {
               </div>
               <div>
                 <h3 className="font-bold text-white mb-1">{edu.degree}</h3>
-                <p className="text-sm text-white/60">{edu.institution} · {edu.location}</p>
+                <p className="text-sm text-white/60">{[edu.institution, edu.location].filter(Boolean).join(" · ")}</p>
               </div>
             </div>
           ))}
