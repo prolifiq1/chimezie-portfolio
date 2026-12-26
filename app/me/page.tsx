@@ -14,7 +14,7 @@ const IMAGES = {
   oldTrafford:
     "https://upload.wikimedia.org/wikipedia/commons/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg",
   mufcCrest:
-    "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/200px-Manchester_United_FC_crest.svg.png",
+    "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/500px-Manchester_United_FC_crest.svg.png",
 };
 
 const writings = [
