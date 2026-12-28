@@ -6,15 +6,11 @@ import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
 
 const IMAGES = {
-  hosseini:
-    "https://upload.wikimedia.org/wikipedia/commons/8/85/Khaled_Hosseini%2C_2013_%28cropped%29.jpg",
+  hosseini: "/me/khaled-hosseini.jpg",
   currentBook:
     "https://covers.openlibrary.org/b/isbn/9780525562023-L.jpg",
-  bruno: "https://upload.wikimedia.org/wikipedia/commons/e/ee/Bruno_Fernandes_Portugal%2C_2018.jpg",
-  oldTrafford:
-    "https://upload.wikimedia.org/wikipedia/commons/1/1a/2023_07_31_arne_mueseler_00060-Verbessert-RR_%2853106651455%29.jpg",
-  mufcCrest:
-    "https://upload.wikimedia.org/wikipedia/en/thumb/7/7a/Manchester_United_FC_crest.svg/500px-Manchester_United_FC_crest.svg.png",
+  bruno: "/me/bruno-fernandes.jpg",
+  mufcCrest: "/me/manchester-united-crest.png",
 };
 
 const writings = [
@@ -577,6 +573,15 @@ export default function MePage() {
           ))}
         </div>
       </section>
+
+      {/* Photo credits, required by the Creative Commons licences */}
+      <p className="px-6 md:px-10 pb-12 max-w-[1400px] mx-auto text-xs text-[var(--muted)] leading-relaxed">
+        Photos, cropped and shown in greyscale:{" "}
+        <a href="https://commons.wikimedia.org/wiki/File:Khaled_Hosseini,_2013_(cropped).jpg" target="_blank" rel="noopener noreferrer" className="underline">Khaled Hosseini</a>{" "}
+        by Counse (<a href="https://creativecommons.org/licenses/by/2.0" target="_blank" rel="noopener noreferrer" className="underline">CC BY 2.0</a>);{" "}
+        <a href="https://commons.wikimedia.org/wiki/File:Bruno_Fernandes_Portugal,_2018.jpg" target="_blank" rel="noopener noreferrer" className="underline">Bruno Fernandes</a>{" "}
+        by Alexander Veprev (<a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener noreferrer" className="underline">CC BY-SA 4.0</a>).
+      </p>
 
       <Footer />
     </div>
