@@ -114,25 +114,13 @@ export default function WorksPage() {
                       </div>
                     </div>
                     <div className="relative aspect-[16/10] md:aspect-auto overflow-hidden">
-                      {cs.heroMockupImage ? (
-                        <Image
-                          src={cs.heroMockupImage}
-                          alt={cs.company}
-                          fill
-                          className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-[1.03]"
-                          sizes="(max-width: 768px) 100vw, 60vw"
-                        />
-                      ) : cs.heroImages && cs.heroImages.length > 0 ? (
-                        <Image
-                          src={cs.heroImages[0]}
-                          alt={cs.company}
-                          fill
-                          className="grayscale group-hover:grayscale-0 object-cover object-top transition duration-500 group-hover:scale-[1.03]"
-                          sizes="(max-width: 768px) 100vw, 60vw"
-                        />
-                      ) : (
-                        <div className={`${cs.color} w-full h-full`} />
-                      )}
+                      <Image
+                        src={cs.thumbnail}
+                        alt={`${cs.company} product design`}
+                        fill
+                        className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-[1.03]"
+                        sizes="(max-width: 768px) 100vw, 60vw"
+                      />
                     </div>
                   </div>
                 </div>

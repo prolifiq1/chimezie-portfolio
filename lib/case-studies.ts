@@ -13,6 +13,8 @@ export type CaseStudy = {
   heroImages?: string[];
   heroDesktopImage?: string;
   heroMockupImage?: string;
+  /** 16:10 image for cards that link to this case study */
+  thumbnail: string;
   mobileApp?: boolean;
   liveUrl?: string;
   logo?: string;
@@ -64,6 +66,7 @@ export type CaseStudy = {
 export const caseStudies: CaseStudy[] = [
   {
     slug: "casava",
+    thumbnail: "/thumbnails/casava.jpg",
     company: "Casava",
     role: "Senior Product Designer",
     period: "Nov 2023 – Oct 2025",
@@ -250,6 +253,7 @@ export const caseStudies: CaseStudy[] = [
 
   {
     slug: "kaabo",
+    thumbnail: "/thumbnails/kaabo.jpg",
     company: "Kaabo",
     role: "Product Designer",
     period: "Oct 2024 – Oct 2025",
@@ -470,6 +474,7 @@ export const caseStudies: CaseStudy[] = [
 
   {
     slug: "bitpowr",
+    thumbnail: "/thumbnails/bitpowr.jpg",
     company: "Bitpowr",
     role: "Product Designer",
     period: "May 2022 – Jul 2023",
@@ -569,6 +574,7 @@ export const caseStudies: CaseStudy[] = [
 
   {
     slug: "hydrogen",
+    thumbnail: "/thumbnails/hydrogen.jpg",
     company: "Hydrogen",
     role: "Senior Product Designer",
     period: "Mar 2023 – Sep 2023",
@@ -664,6 +670,7 @@ export const caseStudies: CaseStudy[] = [
 
   {
     slug: "credpal",
+    thumbnail: "/thumbnails/credpal.jpg",
     company: "CredPal",
     role: "Product Designer",
     period: "Nov 2021 – Mar 2022",
@@ -888,6 +895,7 @@ export const caseStudies: CaseStudy[] = [
 
   {
     slug: "invester",
+    thumbnail: "/thumbnails/invester.jpg",
     company: "Invester",
     role: "Product Designer",
     period: "2024",

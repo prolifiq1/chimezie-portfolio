@@ -8,28 +8,28 @@ const projects = [
     slug: "casava",
     title: "Casava Insurtech",
     category: "Dashboard Design",
-    image: "/casava/hero-mockup.jpg",
+    image: "/thumbnails/casava.jpg",
     color: "#1A1A1A",
   },
   {
     slug: "kaabo",
     title: "Kaabo PropTech",
     category: "UX Redesign",
-    image: "/kaabo/detail-property.png",
+    image: "/thumbnails/kaabo.jpg",
     color: "#222222",
   },
   {
     slug: "bitpowr",
     title: "BitPowr",
     category: "Blockchain Infra",
-    image: "/bitpowr/hero-mockup.jpg",
+    image: "/thumbnails/bitpowr.jpg",
     color: "#151515",
   },
   {
     slug: "hydrogen",
     title: "Hydrogen Pay",
     category: "Fintech Design",
-    image: "/hydrogen/hero-mockup.jpg",
+    image: "/thumbnails/hydrogen.jpg",
     color: "#181818",
   },
 ];
@@ -58,13 +58,14 @@ export default function Work() {
             style={{ transitionDelay: `${i * 0.1}s` }}
           >
             <div
-              className="relative aspect-[4/3] rounded-xl overflow-hidden"
+              className="relative aspect-[16/10] rounded-xl overflow-hidden"
               style={{ background: p.color }}
             >
               <Image
                 src={p.image}
                 alt={p.title}
                 fill
+                sizes="(max-width: 768px) 100vw, 50vw"
                 className="card-image object-cover"
               />
             </div>

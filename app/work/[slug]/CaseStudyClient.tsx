@@ -56,25 +56,35 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
   const [activeSection, setActiveSection] = useState("overview");
 
   useEffect(() => {
-    const observer = new IntersectionObserver(
+    // Reveals sections as they enter the screen. Kept apart from the contents
+    // tracker below, whose narrow band the last section can never scroll into.
+    const revealObserver = new IntersectionObserver(
       (entries) => {
         entries.forEach((e) => {
-          if (e.isIntersecting) {
-            e.target.classList.add("visible");
-            if (e.target.id && tocSections.some((s) => s.id === e.target.id)) {
-              setActiveSection(e.target.id);
-            }
-          }
+          if (e.isIntersecting) e.target.classList.add("visible");
+        });
+      },
+      { rootMargin: "0px 0px -40px 0px" }
+    );
+    document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+
+    const tocObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => {
+          if (e.isIntersecting) setActiveSection(e.target.id);
         });
       },
       { threshold: 0.1, rootMargin: "0px 0px -60% 0px" }
     );
-    document.querySelectorAll(".reveal, [id]").forEach((el) => {
-      if (el.classList.contains("reveal") || tocSections.some((s) => s.id === el.id)) {
-        observer.observe(el);
-      }
+    tocSections.forEach(({ id }) => {
+      const el = document.getElementById(id);
+      if (el) tocObserver.observe(el);
     });
-    return () => observer.disconnect();
+
+    return () => {
+      revealObserver.disconnect();
+      tocObserver.disconnect();
+    };
   }, []);
 
   const industryTags = cs.category.split("·").map((t) => t.trim());
@@ -430,13 +440,7 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
                       href={`/work/${slug}`}
                       className="group relative block overflow-hidden rounded-xl aspect-[16/10]"
                     >
-                      {other.heroMockupImage ? (
-                        <Image src={other.heroMockupImage} alt={other.company} fill className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-105" sizes="50vw" />
-                      ) : other.heroImages && other.heroImages.length > 0 ? (
-                        <Image src={other.heroImages[0]} alt={other.company} fill className="grayscale group-hover:grayscale-0 object-cover object-top transition duration-500 group-hover:scale-105" sizes="50vw" />
-                      ) : (
-                        <div className={`${other.color} w-full h-full`} />
-                      )}
+                      <Image src={other.thumbnail} alt={other.company} fill className="grayscale group-hover:grayscale-0 object-cover transition duration-500 group-hover:scale-105" sizes="(max-width: 768px) 100vw, 50vw" />
                       <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
                       <div className="absolute bottom-4 left-4">
                         <p className="text-white text-lg font-bold">{other.company}</p>
