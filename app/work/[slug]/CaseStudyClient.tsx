@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import ProjectDemo from "@/components/demo/ProjectDemo";
+import { demos } from "@/lib/demos";
 import { getCaseStudy } from "@/lib/case-studies";
 import type { CaseStudy } from "@/lib/case-studies";
 import SymptomSensePrototype from "@/components/SymptomSensePrototype";
@@ -177,6 +179,14 @@ export default function CaseStudyClient({ cs }: { cs: CaseStudy }) {
           ))}
         </div>
       </div>
+
+      {demos[cs.slug] && (
+        <section aria-labelledby="demo-title" className="reveal max-w-[1200px] mx-auto px-5 md:px-8 mb-20">
+          <h2 id="demo-title" className="text-2xl md:text-3xl font-bold text-[var(--ink)] leading-tight mb-2">{demos[cs.slug].headline}</h2>
+          <p className="text-[15px] text-[var(--ink)]/60 leading-relaxed mb-8 max-w-[60ch]">{demos[cs.slug].intro}</p>
+          <ProjectDemo slug={cs.slug} />
+        </section>
+      )}
 
       {/* Main content with sidebar TOC */}
       <div className="max-w-[1200px] mx-auto px-5 md:px-8 flex gap-12">

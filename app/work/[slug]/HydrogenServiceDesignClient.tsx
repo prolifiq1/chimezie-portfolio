@@ -5,6 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import ProjectDemo from "@/components/demo/ProjectDemo";
+import { demos } from "@/lib/demos";
 import type { CaseStudy } from "@/lib/case-studies";
 import EcosystemMap from "@/components/diagrams/EcosystemMap";
 import JourneyMap from "@/components/diagrams/JourneyMap";
@@ -86,6 +88,12 @@ export default function HydrogenServiceDesignClient({ cs }: { cs: CaseStudy }) {
           {cs.summary}
         </p>
       </div>
+
+      <section aria-labelledby="demo-title" className="reveal max-w-[1400px] mx-auto px-6 md:px-10 pb-20">
+        <h2 id="demo-title" className="text-2xl md:text-3xl font-black tracking-tight text-white leading-tight mb-2">{demos.hydrogen.headline}</h2>
+        <p className="text-[15px] text-white/70 leading-relaxed mb-8 max-w-[60ch]">{demos.hydrogen.intro}</p>
+        <ProjectDemo slug="hydrogen" />
+      </section>
 
       {/* Honesty Callout */}
       <div className="max-w-[1400px] mx-auto px-6 md:px-10 pb-20">
